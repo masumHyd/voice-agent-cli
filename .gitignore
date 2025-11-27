@@ -1,0 +1,68 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+android/app/build/
+android/.gradle/
+ios/build/
+ios/Pods/
+
+# Metro
+.metro-health-check*
+
+# Debug
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Testing
+coverage/
+
+# Temporary files
+*.log
+*.tmp
+
+# Buck
+buck-out/
+\.buckd/
+
+# Android
+*.apk
+*.aab
+*.dex
+*.class
+*.keystore
+!debug.keystore
+local.properties
+
+# iOS
+*.ipa
+*.xcuserstate
+*.xcworkspace
+!*.xcworkspace/contents.xcworkspacedata
+xcuserdata/
+DerivedData/
+Pods/
+
+# Gradle
+.gradle/
+build/
+
+# Watchman
+.watchmanconfig
+
+# Bundle artifacts
+*.jsbundle
+*.bundle
