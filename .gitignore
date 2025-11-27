@@ -32,3 +32,12 @@ google-services.json
 
 # Android Profiling
 *.hprof
+
+node_modules/
+.expo/
+.expo-shared/
+build/
+android/
+ios/
+*.log
+
